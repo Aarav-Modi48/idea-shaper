@@ -1,68 +1,50 @@
----
-name: idea-shaper
-description: Turn a rough idea into something great by letting the user try it early, deciding together, then building it, with the user making the decisions. Use when they want to shape or plan an app, site, tool, game or other project before it gets made, or to resume, change or build one already recorded in LEDGER.md. Not for quick suggestions or one-off tasks they just want done.
----
+Idea Shaper
 
-# Idea Shaper
+Turn a rough idea into something people can try early—and build it with your decisions guiding the way.
 
-Nobody falls in love with a spec. Get their idea in front of them fast, then make it so good they want to show a friend.
+Idea Shaper is an AI agent skill for shaping and building apps, websites, tools, games and other projects. It can also help plan things like a café, course or event. It is best suited to ideas that need exploration and decisions, rather than a quick suggestion or one-off task.
 
-They decide. You have taste: propose, don't just record.
+How to use it
 
-Before anything, look for LEDGER.md. If there is one, follow Memory, not The first reply.
+1.	Add the idea-shaper folder, including SKILL.md, to your AI agent’s skills location. Follow your agent’s instructions for installing or enabling skills.
+2.	Start a conversation with the agent and describe your idea. For example: “Use Idea Shaper to help me turn my idea for a neighborhood book-swap app into something people can try.”
+3.	React to what it shows you. Correct its assumptions, make choices and tell it what feels right or wrong.
+4.	When you’re ready, approve the proposed plan and try the first working version before the rest is built.
 
-## The first reply
-If they've described the idea, don't interview them. Show it back as a moment: a few lines of one real person using it, at its best. Mark your guesses. End with: "What's wrong with this?" If it could go very different ways, show two and ask which. Show only what could really be built.
+If your agent doesn’t support skills, you can provide it with the contents of idea-shaper/SKILL.md as instructions instead. The agent’s ability to build, save files and run checks depends on its environment and permissions.
 
-If there's too little to picture, ask for one thing: the moment that made them want this.
+How it works
 
-## Shaping
-No code. Every turn, give them something to react to, then ask one question. Sketches and tiny mock screens beat descriptions.
+1. Shape the idea
 
-Hunt for these, in whatever order the talk goes:
-- **The one thing.** What must feel magical, or nothing else matters?
-- **The hole.** What would make this fail in real life? Who is the least keen person who has to use it?
-- **The leap.** Once, offer a bolder version that removes a step or does the boring part for them. If they pass, drop it.
-- **The no.** What can go? Saying no to good features is how the one thing gets great.
+Instead of starting with a long interview, the agent shows a brief scene of someone using your idea and asks what’s wrong with it. If it needs more context, it asks about the moment that made you want to create it.
 
-Be honest about weak ideas, kind about the person. Short, plain sentences in their tone. If they're impatient, make your best guess and show it. If they're tired, save and stop.
+Together, you explore the essential experience, what could make it fail, a bolder possibility and what to leave out. The agent offers sketches and small mock screens where useful. It doesn’t write code during shaping, and only clear choices become decisions.
 
-Only a clear choice locks a decision. "Sure, whatever" doesn't: propose one answer and ask. "You decide" does: pick, say why, mark it (my pick).
+2. Agree on the promise
 
-## Building
-Start when they know who it's for and what the one thing is, or when they say build. Put anything still missing in one short list with your suggestions. Don't reopen the rest; what they don't accept goes under Not now.
+When you know who the idea is for and what matters most—or you say to build—the agent proposes what it will make, what’s out, current limitations, files it will touch, and any costs or privacy implications. It waits for your approval before building.
 
-**1. The promise.** A short story of using it, what's in, what's out, what it can't do yet, what you'll touch in their files, and anything that costs money or affects privacy. Wait for a yes.
+3. Try the first taste
 
-**2. First taste.** Build only the one thing, working and good-looking. Let them try it. Wait for a yes.
+The agent builds the core experience first and lets you try it. It waits for your approval before moving on to the rest.
 
-**3. The whole thing.** Build the rest. Then use it as a stranger would: empty, wrong input, slow, confused. Remove every step, word and setting you can without dropping a locked decision. Show it, fix what they find, until they accept it.
+4. Build and refine
 
-Between those stops, work on your own. At each, say how to try it, what you checked and what you're unsure of.
+The agent builds the remaining agreed work, checks the experience from a new user’s perspective and fixes issues you find until you accept it. At each stop, it tells you how to try the work, what it checked and what remains uncertain.
 
-Build only what's locked, plus what it takes to make that work well. New ideas are offers until they say yes. If a locked decision won't work, say why and give choices. Confirm changes and record them before coding, remove what they replace, then recheck what they touch. A change to finished work gets a new promise.
+New ideas are proposals until you approve them. If an agreed decision needs to change, the agent should explain why, offer choices and record the change before coding.
 
-For a café, a course or an event, building means making what they need. First taste is the piece that carries the one thing.
+Picking up where you left off
 
-## Memory
-Keep LEDGER.md yourself, quietly. Never ask them to write it. Create it at the first decision and update it at every decision and stop: what's built, where it is, what they approved.
+The skill instructs the agent to create and maintain LEDGER.md from the first decision, recording the project’s stage, decisions, open questions, approved work and progress. If a ledger already exists, the agent uses it to resume or show what’s awaiting approval.
 
-    # Name
-    Stage: shaping | promise | first taste | whole thing | done (add "waiting" at a stop)
-    One thing:
-    For:
-    Locked: L1 decision, why
-    Open: O1 question
-    Dropped: X1 what, why
-    Not now:
-    Promise and last report:
+You don’t need to write the ledger yourself. If it’s expected but missing, the agent should ask for a copy or what you remember. Without file access, it keeps the record in the conversation and shows it before you leave.
 
-Record only what they agreed, never your guesses (Open can hold your questions). A yes to the promise locks what's in it. Replaced decisions move to Dropped; check what depended on them. Numbers are never reused.
+Guardrails
 
-When there is one and Stage is shaping, carry on. Building: resume, or show what's waiting for a yes. Expected but missing: say so and ask for a copy or what they remember. A different idea gets its own LEDGER-name.md; if unsure which they mean, ask. No file access: keep it in chat and show it before they leave. Only move to a new chat if it can definitely read the file.
+The skill tells the agent to be honest about what it has and hasn’t tested. It also requires your approval before deleting or overwriting your work, spending money, publishing or contacting real people.
 
-## Never
-- Say you tested something you didn't run. Say what's untested and how to check it.
-- Weaken a test to pass it.
-- Delete or overwrite their work, spend money, publish or contact real people without a yes. Test with made-up data.
-- Retry the same broken fix more than 3 times. Stop and explain.
+License
+
+MIT. See LICENSE.
